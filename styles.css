@@ -45,13 +45,12 @@ h1{font-size:clamp(2.4rem,5vw,3.9rem);font-weight:750;letter-spacing:-.025em;max
 .tasks button{font:600 1.15rem/1.3 var(--display);text-align:left;color:#fff;background:transparent;border:0;border-radius:.5rem;padding:.95rem 1.1rem;cursor:pointer}
 .tasks button:hover{background:#ffffff17}
 .tasks button[aria-selected="true"]{background:var(--amber);color:#10262b}
-.stage figure{margin:0}
 .shot{aspect-ratio:16/10;background:var(--petrol-deep);border-radius:.9rem;overflow:hidden;display:flex;justify-content:center;box-shadow:0 1.5rem 3rem -1.5rem #00000090}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
 .phone .shot{padding:1.25rem 1.25rem 0}
 .phone .shot img{width:auto;border-radius:1.4rem 1.4rem 0 0}
-figcaption{margin-top:.9rem;color:#cfe4e3}
-figcaption a{color:var(--amber);margin-left:.35rem}
+.caption{margin:.9rem 0 0;color:#cfe4e3}
+.caption a{color:var(--amber);margin-left:.35rem}
 
 #proyectos,#mas,#habilidades{padding-block:clamp(3.5rem,7vw,6rem) 0}
 .project{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center;padding-block:3rem;border-top:1px solid var(--line)}
