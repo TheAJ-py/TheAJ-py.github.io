@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anderson Briones · Desarrollador Python y full-stack en Mallorca</title>
+<meta name="description" content="Portfolio de Anderson Briones: software para analizar ventas, automatizar facturas, repartir trabajo y revisar alquileres. Python, TypeScript y la nube.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://theaj-py.github.io/">
+<meta property="og:title" content="Anderson Briones · Desarrollador Python y full-stack">
+<meta property="og:description" content="Convierto tareas repetitivas en software que trabaja solo.">
+<meta property="og:image" content="https://theaj-py.github.io/assets/img/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://theaj-py.github.io/">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#proyectos">Saltar a los proyectos</a>
+
+<header class="top">
+  <a class="brand" href="#">Anderson Briones</a>
+  <nav aria-label="Secciones">
+    <a href="#proyectos">Proyectos</a>
+    <a href="#mas">Más trabajos</a>
+    <a href="#habilidades">Habilidades</a>
+    <a class="cta" href="#contacto">Contactar</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Convierto tareas repetitivas en software que trabaja solo.</h1>
+    <p class="intro">Soy Anderson Josue Briones Martinez, desarrollador Python y full-stack en Palma de Mallorca. Elige una tarea y mira cómo la he resuelto.</p>
+
+    <div class="picker">
+      <div class="tasks" role="tablist" aria-label="Tareas resueltas" aria-orientation="vertical">
+        <button role="tab" id="t-reparto" aria-controls="p-reparto" aria-selected="true">Repartir 38 habitaciones entre 5 camareras</button>
+        <button role="tab" id="t-fdt" aria-controls="p-fdt" aria-selected="false" tabindex="-1">Saber cuánto se ha vendido y a quién</button>
+        <button role="tab" id="t-flow" aria-controls="p-flow" aria-selected="false" tabindex="-1">Pasar cada factura a contabilidad</button>
+        <button role="tab" id="t-rent" aria-controls="p-rent" aria-selected="false" tabindex="-1">Detectar un alquiler que es una estafa</button>
+        <button role="tab" id="t-ftr" aria-controls="p-ftr" aria-selected="false" tabindex="-1">Repetir los mismos clics en varias ventanas</button>
+      </div>
+
+      <div class="stage">
+        <figure role="tabpanel" id="p-reparto" aria-labelledby="t-reparto" class="phone">
+          <div class="shot"><img src="assets/img/reparto.webp" width="640" height="1280" alt="Pantalla móvil con las habitaciones repartidas entre camareras y un 92 % de equilibrio"></div>
+          <figcaption>La app lee el cuadrante del día y equilibra la carga. <a href="#reparto">Ver el proyecto</a></figcaption>
+        </figure>
+        <figure role="tabpanel" id="p-fdt" aria-labelledby="t-fdt">
+          <div class="shot"><img src="assets/img/fdt.webp" width="1360" height="850" loading="lazy" alt="Panel de ventas con ingresos, ticket medio y gráfico de ingresos por producto"></div>
+          <figcaption>Un panel con las cifras y un CRM sencillo. <a href="#fdt">Ver el proyecto</a></figcaption>
+        </figure>
+        <figure role="tabpanel" id="p-flow" aria-labelledby="t-flow">
+          <div class="shot"><img src="assets/img/flowforge.webp" width="1400" height="875" loading="lazy" alt="Ejecución correcta de un flujo que recibe una factura, la valida y la registra"></div>
+          <figcaption>Cada factura sigue un flujo con registro paso a paso. <a href="#flowforge">Ver el proyecto</a></figcaption>
+        </figure>
+        <figure role="tabpanel" id="p-rent" aria-labelledby="t-rent">
+          <div class="shot"><img src="assets/img/rentguard.webp" width="1360" height="850" loading="lazy" alt="RentGuard marcando las señales de estafa sobre el texto de un anuncio"></div>
+          <figcaption>Marca las señales de riesgo sobre el propio anuncio. <a href="#rentguard">Ver el proyecto</a></figcaption>
+        </figure>
+        <figure role="tabpanel" id="p-ftr" aria-labelledby="t-ftr">
+          <div class="shot"><img src="assets/img/ftr.webp" width="1360" height="850" loading="lazy" alt="Web de FTR con la aplicación de automatización de escritorio"></div>
+          <figcaption>Un producto de pago con su web y sus licencias. <a href="#ftr">Ver el proyecto</a></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos" class="wrap">
+  <h2>Proyectos principales</h2>
+
+  <article class="project" id="rentguard">
+    <div class="about">
+      <h3>RentGuard</h3>
+      <p class="status">Producto mínimo terminado y probado en local, todavía sin publicar</p>
+      <p>Ayuda a alquilar en España sin caer en una estafa: analiza anuncios, revisa contratos cláusula a cláusula contra la Ley de Arrendamientos Urbanos y avisa cuando aparece una vivienda que encaja.</p>
+      <ul>
+        <li>Motor de reglas explicables en español, inglés, alemán y catalán</li>
+        <li>El contrato se revisa en el navegador, sin subir el documento</li>
+        <li>Mapa propio, alertas por correo, moderación y pagos con Stripe</li>
+        <li>576 tests automatizados</li>
+      </ul>
+      <p class="stack">TypeScript, Preact, Cloudflare Workers, D1, R2, Hono, Zod, MapLibre, Stripe</p>
+    </div>
+    <img src="assets/img/rentguard.webp" width="1360" height="850" loading="lazy" alt="Portada de RentGuard con un informe de ejemplo de riesgo muy alto">
+  </article>
+
+  <article class="project" id="fdt">
+    <div class="about">
+      <h3>FDT Analítica</h3>
+      <p class="status">Versión 2.1.0, aplicación de escritorio para Windows</p>
+      <p>Reúne los datos de ventas de un negocio y los convierte en indicadores: ingresos, ticket medio, tendencia mensual y mejores productos y clientes.</p>
+      <ul>
+        <li>Importación de CSV con validación y limpieza</li>
+        <li>Clientes, contactos comerciales y oportunidades</li>
+        <li>Usuarios con roles, contraseñas protegidas con bcrypt y registro de actividad</li>
+        <li>En español e inglés, empaquetada como ejecutable de Windows</li>
+      </ul>
+      <p class="stack">Python, Flask, pandas, PostgreSQL o SQLite, React, Vite, PyInstaller</p>
+    </div>
+    <img src="assets/img/fdt.webp" width="1360" height="850" loading="lazy" alt="Panel de FDT Analítica con datos de ejemplo">
+  </article>
+
+  <article class="project" id="flowforge">
+    <div class="about">
+      <h3>FlowForge</h3>
+      <p class="status">Producto mínimo probado de principio a fin con Docker</p>
+      <p>Plataforma para automatizar procesos entre sistemas, al estilo de Zapier o n8n. Un flujo arranca por webhook, horario o a mano, y deja constancia de cada paso.</p>
+      <ul>
+        <li>Reintentos que continúan desde el paso que falló, sin duplicar efectos</li>
+        <li>Credenciales cifradas y roles de administrador, editor y lector</li>
+        <li>49 tests automatizados</li>
+      </ul>
+      <p class="stack">Python, FastAPI, SQLAlchemy, PostgreSQL, Redis, Celery, React, TypeScript, Docker</p>
+    </div>
+    <img src="assets/img/flowforge.webp" width="1400" height="875" loading="lazy" alt="Registro de pasos de un flujo de facturas en FlowForge">
+  </article>
+
+  <article class="project narrow" id="reparto">
+    <div class="about">
+      <h3>Reparto de habitaciones para hotelería</h3>
+      <p class="status">Versión 1.0.5, web y Android</p>
+      <p>Organiza la jornada del departamento de pisos: lee el cuadrante en PDF, detecta el tipo de limpieza de cada habitación y la asigna según dificultad, ritmo de cada persona y zona.</p>
+      <ul>
+        <li>Ajuste manual arrastrando habitaciones</li>
+        <li>Plano por bloques y registro diario exportable a PDF</li>
+        <li>Funciona en el móvil, donde se trabaja</li>
+      </ul>
+      <p class="stack">TypeScript, Vite, Capacitor, PDF.js, jsPDF</p>
+    </div>
+    <img src="assets/img/reparto.webp" width="640" height="1280" loading="lazy" alt="App móvil de reparto de habitaciones con datos de ejemplo">
+  </article>
+
+  <article class="project" id="ftr">
+    <div class="about">
+      <h3>FTR, Fast Task Roblox</h3>
+      <p class="status">En producción, producto de pago</p>
+      <p>Aplicación de escritorio que automatiza tareas repetitivas de Roblox en varias ventanas a la vez, con un editor visual para grabar una tarea y reproducirla reconociendo lo que hay en pantalla. Me he ocupado del producto entero: aplicación, web, cobro y actualizaciones.</p>
+      <ul>
+        <li>Pago con Stripe y entrega automática de la licencia</li>
+        <li>Backend sin servidores para licencias y descargas</li>
+        <li>Actualizaciones automáticas con firma digital</li>
+      </ul>
+      <p class="stack">Python, pywebview, Win32, OpenCV, OCR, Cloudflare Workers, D1, R2, Stripe</p>
+      <p><a href="https://ftrvts.com" rel="noopener">Visitar ftrvts.com</a></p>
+    </div>
+    <img src="assets/img/ftr.webp" width="1360" height="850" loading="lazy" alt="Página principal de ftrvts.com">
+  </article>
+
+  <article class="project" id="fts">
+    <div class="about">
+      <h3>FTS Anime Adventures</h3>
+      <p class="status">En desarrollo activo, código privado</p>
+      <p>Juega de forma autónoma partidas de un juego de defensa de torres. Solo mira la pantalla y usa teclado y ratón, sin tocar la memoria del juego.</p>
+      <ul>
+        <li>Lectura de pantalla con dos motores de OCR</li>
+        <li>101 archivos de tests y revisión automática en GitHub Actions</li>
+        <li>Ejecutable para Windows con autocomprobación</li>
+      </ul>
+      <p class="stack">Python, OCR de Windows, RapidOCR, Tkinter, PyInstaller, GitHub Actions</p>
+    </div>
+    <div class="loop">
+      <p>Lo que repite en cada partida</p>
+      <ol>
+        <li>Entra en la partida desde el vestíbulo</li>
+        <li>Camina hasta la entrada enemiga guiándose por el minimapa</li>
+        <li>Coloca las unidades según la configuración</li>
+        <li>Las mejora hasta el nivel máximo</li>
+        <li>Lee el resultado y vuelve a empezar</li>
+      </ol>
+    </div>
+  </article>
+</section>
+
+<section id="mas" class="wrap">
+  <h2>Más trabajos</h2>
+
+  <h3>Inteligencia artificial y visión por computador</h3>
+  <dl>
+    <div><dt>TraductorMods</dt><dd>Traduce al español los textos de mods de Minecraft con un modelo neuronal que se ejecuta en el propio ordenador, sin enviar nada a Internet. Java, beta.</dd></div>
+    <div><dt>Tower Agent</dt><dd>Aprende estrategias a partir de demostraciones humanas y las ejecuta verificando cada acción en pantalla. Python.</dd></div>
+    <div><dt>Autopilot</dt><dd>Un modelo de lenguaje decide qué rutina ejecutar entre las ya verificadas por una persona, sin poder inventar clics. Python.</dd></div>
+  </dl>
+
+  <h3>Automatización de videojuegos y herramientas de Windows</h3>
+  <dl>
+    <div><dt>Macros para juegos</dt><dd>Bots de pesca, mazmorras y eventos para Slayer 2, Ouwigahara y Anime Adventures, con lectura de pantalla y ejecutables propios. Python.</dd></div>
+    <div><dt>FTS Fast Task Studio</dt><dd>Detecta los juegos instalados y prepara el equipo para jugar, con confirmación antes de cerrar programas. Python.</dd></div>
+    <div><dt>RobloxLauncher</dt><dd>Lanzador con perfiles y configuración, separado en capas y con tests. C#, .NET 9, WPF.</dd></div>
+    <div><dt>MultiRoblox Studio</dt><dd>Reescritura del proyecto libre de Dashbloxx para preparar pruebas con varios clientes en Roblox Studio. C#, licencia GPL-3.0.</dd></div>
+  </dl>
+
+  <h3>Web, móvil y otros</h3>
+  <dl>
+    <div><dt>Gestión de torneos</dt><dd>Plataforma web con registro verificado por correo, inscripciones, resultados y clasificación. Proyecto académico, Python y Flask.</dd></div>
+    <div><dt>StaffFlow</dt><dd>API para gestionar plantillas de personal: empleados y departamentos, con turnos previstos. En una fase inicial. FastAPI.</dd></div>
+    <div><dt>Reels en cola</dt><dd>App experimental que usa el servicio de accesibilidad para reunir los vídeos de una conversación y verlos seguidos. Android, Kotlin.</dd></div>
+    <div><dt>Dungeon RPG</dt><dd>Base de un juego de mazmorras para Roblox Studio. Luau y Rojo.</dd></div>
+    <div><dt>Bot de capturas para Discord</dt><dd>Vigila una carpeta y envía cada imagen nueva por mensaje privado. Python.</dd></div>
+  </dl>
+</section>
+
+<section id="habilidades" class="wrap">
+  <h2>Con qué trabajo</h2>
+  <div class="skills">
+    <div><h3>Lenguajes</h3><p>Python, TypeScript, JavaScript, SQL, C#, Java, Kotlin, Luau, HTML y CSS</p></div>
+    <div><h3>Backend y datos</h3><p>FastAPI, Flask, PostgreSQL, SQLite, Redis, Celery, pandas</p></div>
+    <div><h3>Interfaces</h3><p>React, Preact, Vite, pywebview, Tkinter, WPF, Capacitor</p></div>
+    <div><h3>Nube y producto</h3><p>Cloudflare Workers, D1 y R2, Docker, Stripe, GitHub Actions, PyInstaller</p></div>
+    <div><h3>Forma de trabajar</h3><p>Tests automatizados, control de versiones con Git y desarrollo asistido por IA con Claude Code y Codex</p></div>
+    <div><h3>Formación</h3><p>Curso de Programación en Python, Tokio School, y aprendizaje autodidacta continuo</p></div>
+  </div>
+</section>
+
+<section id="contacto" class="contact">
+  <div class="wrap">
+    <h2>¿Qué tarea os está quitando tiempo?</h2>
+    <p>Busco oportunidades como desarrollador Python o full-stack, en Mallorca o en remoto.</p>
+    <p class="actions">
+      <a class="button" href="mailto:andersonbriones123@gmail.com">Escribir un correo</a>
+      <button type="button" class="copy" data-copy="andersonbriones123@gmail.com">Copiar la dirección</button>
+      <a href="tel:+34641706370">Llamar al +34 641 706 370</a>
+      <a href="https://github.com/TheAJ-py" rel="noopener">GitHub: TheAJ-py</a>
+    </p>
+    <p class="email">andersonbriones123@gmail.com<br>+34 641 706 370</p>
+    <p class="legal">© 2026 Anderson Josue Briones Martinez. Las capturas usan datos ficticios. Roblox, Minecraft y los demás nombres de terceros pertenecen a sus propietarios, sin afiliación con estos proyectos.</p>
+  </div>
+</section>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>
